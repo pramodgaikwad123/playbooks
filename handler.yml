@@ -12,6 +12,7 @@
    handlers:
      - name: restart_httpd
        become: true
-       service:
+       service :
          name: httpd
-         state: started
+         state: restarted
+         enabled: true
